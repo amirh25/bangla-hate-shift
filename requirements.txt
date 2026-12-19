@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+# BanglaBERT experiments only (GPU):
+# torch>=2.0
+# transformers>=4.40

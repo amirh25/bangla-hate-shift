@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or the Sylheti benchmark, please cite the thesis."
+title: "Why Bangla Hate Speech Models Fail Across Datasets: A Leakage-Aware, Controlled Study of Dataset, Dialect and Script Shift"
+type: software
+authors:
+  - family-names: Hamza
+    given-names: Amir
+    affiliation: "Metropolitan University, Sylhet, Bangladesh"
+version: "1.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/amirh25/bangla-hate-shift"

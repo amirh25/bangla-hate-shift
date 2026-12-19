@@ -1,0 +1,6 @@
+data/*.csv
+harmonized/
+work/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
