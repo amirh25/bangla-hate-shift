@@ -1,0 +1,81 @@
+Model,Train,Variety,Category,N,Recall
+M1,BD-SHS,Standard,Slander_Offense,1077,84.31
+M1,BD-SHS,Standard,Abusive_Violence,393,91.09
+M1,BD-SHS,Standard,Gender_Hate,253,83.0
+M1,BD-SHS,Standard,Religious_Hate,111,88.29
+M1,BD-SHS,Barishal,Slander_Offense,1077,82.17
+M1,BD-SHS,Barishal,Abusive_Violence,393,85.75
+M1,BD-SHS,Barishal,Gender_Hate,253,80.63
+M1,BD-SHS,Barishal,Religious_Hate,111,85.59
+M1,BD-SHS,Noakhali,Slander_Offense,1077,78.74
+M1,BD-SHS,Noakhali,Abusive_Violence,393,81.68
+M1,BD-SHS,Noakhali,Gender_Hate,253,73.52
+M1,BD-SHS,Noakhali,Religious_Hate,111,77.48
+M1,BD-SHS,Chittagong,Slander_Offense,1077,54.87
+M1,BD-SHS,Chittagong,Abusive_Violence,393,74.81
+M1,BD-SHS,Chittagong,Gender_Hate,253,72.73
+M1,BD-SHS,Chittagong,Religious_Hate,111,63.96
+M1,BD-SHS,Sylheti,Slander_Offense,1077,74.37
+M1,BD-SHS,Sylheti,Abusive_Violence,393,80.92
+M1,BD-SHS,Sylheti,Gender_Hate,253,73.91
+M1,BD-SHS,Sylheti,Religious_Hate,111,68.47
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Slander_Offense,1077,86.82
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Abusive_Violence,393,91.86
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Gender_Hate,253,84.98
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Religious_Hate,111,89.19
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Slander_Offense,1077,84.59
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Abusive_Violence,393,89.06
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Gender_Hate,253,82.21
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Religious_Hate,111,85.59
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Slander_Offense,1077,82.54
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Abusive_Violence,393,86.26
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Gender_Hate,253,79.05
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Religious_Hate,111,80.18
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Slander_Offense,1077,58.22
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Abusive_Violence,393,77.35
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Gender_Hate,253,74.31
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Religious_Hate,111,64.86
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Slander_Offense,1077,76.6
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Abusive_Violence,393,83.97
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Gender_Hate,253,78.26
+M1,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Religious_Hate,111,73.87
+M2,BD-SHS,Standard,Slander_Offense,1077,89.97
+M2,BD-SHS,Standard,Abusive_Violence,393,92.62
+M2,BD-SHS,Standard,Gender_Hate,253,86.17
+M2,BD-SHS,Standard,Religious_Hate,111,93.69
+M2,BD-SHS,Barishal,Slander_Offense,1077,89.88
+M2,BD-SHS,Barishal,Abusive_Violence,393,90.08
+M2,BD-SHS,Barishal,Gender_Hate,253,87.35
+M2,BD-SHS,Barishal,Religious_Hate,111,90.99
+M2,BD-SHS,Noakhali,Slander_Offense,1077,89.32
+M2,BD-SHS,Noakhali,Abusive_Violence,393,88.3
+M2,BD-SHS,Noakhali,Gender_Hate,253,83.0
+M2,BD-SHS,Noakhali,Religious_Hate,111,82.88
+M2,BD-SHS,Chittagong,Slander_Offense,1077,72.79
+M2,BD-SHS,Chittagong,Abusive_Violence,393,82.19
+M2,BD-SHS,Chittagong,Gender_Hate,253,79.45
+M2,BD-SHS,Chittagong,Religious_Hate,111,72.97
+M2,BD-SHS,Sylheti,Slander_Offense,1077,89.97
+M2,BD-SHS,Sylheti,Abusive_Violence,393,89.57
+M2,BD-SHS,Sylheti,Gender_Hate,253,86.17
+M2,BD-SHS,Sylheti,Religious_Hate,111,84.68
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Slander_Offense,1077,91.83
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Abusive_Violence,393,93.89
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Gender_Hate,253,88.93
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Standard,Religious_Hate,111,96.4
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Slander_Offense,1077,91.46
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Abusive_Violence,393,92.88
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Gender_Hate,253,88.93
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Barishal,Religious_Hate,111,92.79
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Slander_Offense,1077,91.36
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Abusive_Violence,393,89.82
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Gender_Hate,253,84.98
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Noakhali,Religious_Hate,111,85.59
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Slander_Offense,1077,74.93
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Abusive_Violence,393,85.75
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Gender_Hate,253,80.24
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Chittagong,Religious_Hate,111,75.68
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Slander_Offense,1077,90.99
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Abusive_Violence,393,92.88
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Gender_Hate,253,87.35
+M2,BD-SHS+BanTH-Banglish (LODO held-out BIDWESH),Sylheti,Religious_Hate,111,86.49
